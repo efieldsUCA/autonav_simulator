@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.o
+autonav
+
+# Editor settings (keep the shared build task)
+.vscode/*
+!.vscode/tasks.json
